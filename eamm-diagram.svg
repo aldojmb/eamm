@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" width="900" height="580" font-family="Arial, sans-serif">
+
+  <!-- Background -->
+  <rect width="900" height="580" fill="#FAFAFA" rx="12"/>
+
+  <!-- Title -->
+  <text x="450" y="44" text-anchor="middle" font-size="22" font-weight="bold" fill="#1A1A1A">Enterprise Agentic Maturity Model (EAMM)</text>
+  <text x="450" y="68" text-anchor="middle" font-size="13" fill="#666666">Seven levels from organizational unawareness to agentic-native operations</text>
+
+  <!-- Arrow spine (upward) -->
+  <line x1="120" y1="520" x2="120" y2="110" stroke="#DDDDDD" stroke-width="3"/>
+  <polygon points="120,98 113,116 127,116" fill="#DDDDDD"/>
+  <text x="108" y="530" text-anchor="middle" font-size="11" fill="#999999" transform="rotate(-90, 108, 480)">MATURITY</text>
+
+  <!-- Level definitions: y positions stepping up -->
+  <!-- L1 y=500, L2 y=435, L3 y=370, L4 y=305, L5 y=240, L6 y=175, L7 y=110 -->
+
+  <!-- Level 1 -->
+  <rect x="140" y="490" width="700" height="44" rx="8" fill="#F3F4F6" stroke="#E5E7EB" stroke-width="1"/>
+  <rect x="140" y="490" width="6" height="44" rx="3" fill="#9CA3AF"/>
+  <text x="162" y="509" font-size="12" font-weight="bold" fill="#6B7280">Level 1</text>
+  <text x="232" y="509" font-size="12" font-weight="bold" fill="#1A1A1A">Unaware</text>
+  <text x="162" y="526" font-size="11" fill="#6B7280">No process evaluation. No shared understanding of what agentic AI requires.</text>
+
+  <!-- Level 2 -->
+  <rect x="140" y="425" width="700" height="44" rx="8" fill="#FFF7ED" stroke="#FED7AA" stroke-width="1"/>
+  <rect x="140" y="425" width="6" height="44" rx="3" fill="#F97316"/>
+  <text x="162" y="444" font-size="12" font-weight="bold" fill="#9A3412">Level 2</text>
+  <text x="232" y="444" font-size="12" font-weight="bold" fill="#1A1A1A">Process Ready</text>
+  <text x="162" y="461" font-size="11" fill="#6B7280">Bad processes redesigned. Candidate workflows documented and validated by business owners.</text>
+
+  <!-- Level 3 -->
+  <rect x="140" y="360" width="700" height="44" rx="8" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1"/>
+  <rect x="140" y="360" width="6" height="44" rx="3" fill="#EAB308"/>
+  <text x="162" y="379" font-size="12" font-weight="bold" fill="#854D0E">Level 3</text>
+  <text x="232" y="379" font-size="12" font-weight="bold" fill="#1A1A1A">Org Ready</text>
+  <text x="162" y="396" font-size="11" fill="#6B7280">Governance, policies, security, and user enablement in place. Leadership committed to learning from errors.</text>
+
+  <!-- Level 4 -->
+  <rect x="140" y="295" width="700" height="44" rx="8" fill="#F0FDF4" stroke="#BBF7D0" stroke-width="1"/>
+  <rect x="140" y="295" width="6" height="44" rx="3" fill="#22C55E"/>
+  <text x="162" y="314" font-size="12" font-weight="bold" fill="#15803D">Level 4</text>
+  <text x="232" y="314" font-size="12" font-weight="bold" fill="#1A1A1A">Agent Active</text>
+  <text x="162" y="331" font-size="11" fill="#6B7280">First agent live in production internally. Feedback loops running. Errors captured and converted to improvements.</text>
+
+  <!-- Level 5 — PMF badge -->
+  <rect x="140" y="230" width="700" height="44" rx="8" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+  <rect x="140" y="230" width="6" height="44" rx="3" fill="#3B82F6"/>
+  <text x="162" y="249" font-size="12" font-weight="bold" fill="#1D4ED8">Level 5</text>
+  <text x="232" y="249" font-size="12" font-weight="bold" fill="#1A1A1A">Agentic Scaling</text>
+  <text x="162" y="266" font-size="11" fill="#6B7280">Expanding to more users and processes. Deployment playbook becoming repeatable across agents.</text>
+
+  <!-- Level 6 -->
+  <rect x="140" y="165" width="700" height="44" rx="8" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1"/>
+  <rect x="140" y="165" width="6" height="44" rx="3" fill="#8B5CF6"/>
+  <text x="162" y="184" font-size="12" font-weight="bold" fill="#6D28D9">Level 6</text>
+  <text x="232" y="184" font-size="12" font-weight="bold" fill="#1A1A1A">Agentic Enterprise</text>
+  <text x="162" y="201" font-size="11" fill="#6B7280">Multiple coordinated agents. Inter-agent orchestration with governance. Each new agent deploys faster.</text>
+
+  <!-- Level 7 — star treatment -->
+  <rect x="140" y="100" width="700" height="44" rx="8" fill="#FFF1F2" stroke="#FECDD3" stroke-width="1.5"/>
+  <rect x="140" y="100" width="6" height="44" rx="3" fill="#EF4444"/>
+  <text x="162" y="119" font-size="12" font-weight="bold" fill="#B91C1C">Level 7</text>
+  <text x="232" y="119" font-size="12" font-weight="bold" fill="#1A1A1A">Agentic Native</text>
+  <text x="162" y="136" font-size="11" fill="#6B7280">Organization redesigned around agents. New initiatives built agent-first. Agents are the operating model.</text>
+  <rect x="750" y="108" width="82" height="22" rx="11" fill="#EF4444"/>
+  <text x="791" y="123" text-anchor="middle" font-size="10" font-weight="bold" fill="white">NORTH STAR</text>
+
+  <!-- Two Readiness Problems annotation -->
+  <rect x="840" y="360" width="10" height="200" rx="4" fill="#FCA5A5" opacity="0.5"/>
+  <text x="862" y="465" text-anchor="middle" font-size="10" fill="#EF4444" transform="rotate(90, 862, 465)">PROCESS READINESS</text>
+
+  <rect x="840" y="160" width="10" height="190" rx="4" fill="#93C5FD" opacity="0.5"/>
+  <text x="862" y="260" text-anchor="middle" font-size="10" fill="#3B82F6" transform="rotate(90, 862, 260)">ORG READINESS</text>
+
+  <!-- Footer -->
+  <text x="450" y="570" text-anchor="middle" font-size="11" fill="#9CA3AF">© Aldo J. Macías  ·  linkedin.com/in/aldojmacias  ·  github.com/aldojmb/eamm</text>
+
+</svg>
