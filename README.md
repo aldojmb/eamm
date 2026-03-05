@@ -2,7 +2,7 @@
 
 **A 7-level framework for diagnosing and advancing organizational readiness for agentic AI.**
 
-![EAMM Diagram](./diagram.svg)
+![EAMM Diagram](./eamm-diagram.png)
 
 ---
 
